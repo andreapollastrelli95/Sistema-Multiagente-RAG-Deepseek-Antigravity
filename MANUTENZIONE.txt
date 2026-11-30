@@ -1,0 +1,24 @@
+SISTEMA MULTI-AGENTE RAG
+========================
+
+A COSA SERVE
+RAG locale con modelli open (Ollama).
+Progetto dimostrativo del portfolio.
+
+COME SI APRE
+Dal collegamento sul Desktop o dalla cartella del progetto sul PC.
+
+COSA FARE OGNI TANTO
+Niente di particolare.
+
+SE NON FUNZIONA
+1. Controlla Internet e riapri l’app.
+2. Se parla di "quota": aspetta domani, non è rotta.
+3. Se parla di "chiave": creane una nuova su aistudio.google.com/apikey e inseriscila.
+4. Apri la cartella del progetto con Antigravity (o un altro assistente) e scrivi:
+   "Leggi AGENTS.md. L’app Sistema multi-agente RAG non funziona: ecco cosa vedo: ..."
+
+NON FARE MAI
+- Non inserire una carta di credito e non attivare piani a pagamento.
+- Non cancellare progetti, database o cartelle: prima sposta in "_da_eliminare".
+- Non mandare la chiave Gemini a nessuno.

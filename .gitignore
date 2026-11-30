@@ -4,3 +4,15 @@ __pycache__/
 venv/
 .pytest_cache/
 .rag_cache.json
+
+# Segreti e dati: mai nel repository
+.env
+.env.*
+!.env.example
+*.env
+*token*.txt
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+ACCESSO*.txt
